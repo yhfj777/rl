@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "path": "checkpoints/ppo_seed3.pt",
+      "sha256": "228fb8c53b6d28ada43be42f2fec37b44fe2a21720447d792bc7ccedccd27a68",
+      "groups": [
+        "weights",
+        "vessel-ppo",
+        "pala-ppo"
+      ],
+      "source_checkpoint_sha256": "c35cb02091d160b5e7dc814ba0e21ad80ae1be8e0598ae9810d74eba4357c67b",
+      "availability": "https://github.com/yhfj777/rl/releases/download/v1.0.0/microbubble-inference-weights.zip"
+    },
+    {
+      "path": "checkpoints/grumt_seed2.pt",
+      "sha256": "ac50a309fa9a55816983ef8e79869051aee5af76f881861c78a6ad3edfbdc4a2",
+      "groups": [
+        "weights",
+        "vessel-grumt",
+        "pala-grumt"
+      ],
+      "source_checkpoint_sha256": "754a4b3f7707614ffc05020e4cc355e39ac22899320937a71c563cf8db419cf5",
+      "availability": "https://github.com/yhfj777/rl/releases/download/v1.0.0/microbubble-inference-weights.zip"
+    },
+    {
+      "path": "data/vessel/hard/motion_seg01.csv",
+      "sha256": "78f2270bedd877692fd0788e15883b27eb8df0dfb0bba7b586c4148fa575dad3",
+      "groups": [
+        "vessel-ppo",
+        "vessel-grumt",
+        "vessel-geometric"
+      ],
+      "availability": "distribution pending provenance confirmation"
+    },
+    {
+      "path": "data/vessel/hard/motion_seg02.csv",
+      "sha256": "4b917dd2d04583951a80e1f9a740346fa70f3a1533f00a3af6a74fd9aeb1f5d3",
+      "groups": [
+        "vessel-ppo",
+        "vessel-grumt",
+        "vessel-geometric"
+      ],
+      "availability": "distribution pending provenance confirmation"
+    },
+    {
+      "path": "data/vessel/hard/motion_seg03.csv",
+      "sha256": "de3751f3fb081820134593443cfb44de65f01891866538aaeb088ae6a8840688",
+      "groups": [
+        "vessel-ppo",
+        "vessel-grumt",
+        "vessel-geometric"
+      ],
+      "availability": "distribution pending provenance confirmation"
+    },
+    {
+      "path": "data/vessel/hard/motion_seg04.csv",
+      "sha256": "2d274f951222d52d05e9ca1451387331bbdfe89f1344fdc7c45469de1a5fa9e3",
+      "groups": [
+        "vessel-ppo",
+        "vessel-grumt",
+        "vessel-geometric"
+      ],
+      "availability": "distribution pending provenance confirmation"
+    },
+    {
+      "path": "data/vessel/hard/motion_seg05.csv",
+      "sha256": "fab77f7c93bd1606b72041c38a6459a0347f1ed0fdf16e4094b5550dbfb20a75",
+      "groups": [
+        "vessel-ppo",
+        "vessel-grumt",
+        "vessel-geometric"
+      ],
+      "availability": "distribution pending provenance confirmation"
+    },
+    {
+      "path": "data/vessel/hard/motion_seg06.csv",
+      "sha256": "dfb39ec967fee95708a72d4232039ada2b1397095f3e85ec80ed37029a850c68",
+      "groups": [
+        "vessel-ppo",
+        "vessel-grumt",
+        "vessel-geometric"
+      ],
+      "availability": "distribution pending provenance confirmation"
+    },
+    {
+      "path": "data/vessel/hard/motion_seg07.csv",
+      "sha256": "2eb24ab182886a93a96e49323acd109032ab2c1027cba16a7a0738e7eb793f45",
+      "groups": [
+        "vessel-ppo",
+        "vessel-grumt",
+        "vessel-geometric"
+      ],
+      "availability": "distribution pending provenance confirmation"
+    },
+    {
+      "path": "data/vessel/hard/motion_seg08.csv",
+      "sha256": "fd10517ecf18f7a61f6e12d388052d02b826c4a94fdf44949469dc0c7e78705a",
+      "groups": [
+        "vessel-ppo",
+        "vessel-grumt",
+        "vessel-geometric"
+      ],
+      "availability": "distribution pending provenance confirmation"
+    },
+    {
+      "path": "external/grumt/net_gru.py",
+      "sha256": "12176678bf76b41d2ac730b4b1aa76a2d75563dc58ddb6135c7f0e92ff9ac747",
+      "groups": [
+        "vessel-grumt",
+        "pala-grumt"
+      ],
+      "availability": "obtain from original authors"
+    },
+    {
+      "path": "data/pala/test/seg_01_block18_noise40.csv",
+      "sha256": "a3436ff29972949d5b1c4e35e7abed4f3d773118d06f8e7ade38cd7ff7bae7b0",
+      "groups": [
+        "pala-ppo",
+        "pala-grumt"
+      ],
+      "availability": "processed export not yet published"
+    },
+    {
+      "path": "checkpoints/initialization_seed0.pt",
+      "sha256": "502d6eec95c572d4c7211bef7d496aef67e31c26780908138cec4c036b8b47f8",
+      "groups": [
+        "paper-tests"
+      ],
+      "availability": "not yet published"
+    },
+    {
+      "path": "data/stress/hard/train_tracks.csv",
+      "sha256": "ef77279bbfa0d6a1960026d67ce093abf275408fb23d936d438a6d034010fe76",
+      "groups": [
+        "paper-tests"
+      ],
+      "availability": "not yet published"
+    }
+  ]
+}

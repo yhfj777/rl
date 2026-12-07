@@ -1,0 +1,788 @@
+{
+  "date": "2026-11-18",
+  "host": "L20",
+  "scope": "Retained-checkpoint inference and scoring; no full retraining.",
+  "environment": {
+    "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+    "platform": "Linux-5.7.9-1.el8.elrepo.x86_64-x86_64-with-glibc2.31",
+    "torch": "2.5.1+cu124",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "cuda": "12.4",
+    "cudnn": 90100,
+    "device": "NVIDIA L20"
+  },
+  "main_batch_jobs": 41,
+  "main_batch_failed": 0,
+  "asset_hashes": {
+    "ppo_seed3.pt": "c35cb02091d160b5e7dc814ba0e21ad80ae1be8e0598ae9810d74eba4357c67b",
+    "grumt_seed2.pt": "754a4b3f7707614ffc05020e4cc355e39ac22899320937a71c563cf8db419cf5",
+    "net_gru.py": "12176678bf76b41d2ac730b4b1aa76a2d75563dc58ddb6135c7f0e92ff9ac747",
+    "hard/motion_seg01.csv": "78f2270bedd877692fd0788e15883b27eb8df0dfb0bba7b586c4148fa575dad3",
+    "hard/motion_seg02.csv": "4b917dd2d04583951a80e1f9a740346fa70f3a1533f00a3af6a74fd9aeb1f5d3",
+    "hard/motion_seg03.csv": "de3751f3fb081820134593443cfb44de65f01891866538aaeb088ae6a8840688",
+    "hard/motion_seg04.csv": "2d274f951222d52d05e9ca1451387331bbdfe89f1344fdc7c45469de1a5fa9e3",
+    "hard/motion_seg05.csv": "fab77f7c93bd1606b72041c38a6459a0347f1ed0fdf16e4094b5550dbfb20a75",
+    "hard/motion_seg06.csv": "dfb39ec967fee95708a72d4232039ada2b1397095f3e85ec80ed37029a850c68",
+    "hard/motion_seg07.csv": "2eb24ab182886a93a96e49323acd109032ab2c1027cba16a7a0738e7eb793f45",
+    "hard/motion_seg08.csv": "fd10517ecf18f7a61f6e12d388052d02b826c4a94fdf44949469dc0c7e78705a"
+  },
+  "vessel_hard": {
+    "ppo": {
+      "counts": {
+        "archived": {
+          "tp": 407347,
+          "fp": 104327,
+          "fn": 108522,
+          "tp_pt": 488148,
+          "fp_pt": 55517,
+          "fn_pt": 76444,
+          "idsw": 19904,
+          "g_tot": 564592,
+          "frames": 8000
+        },
+        "rerun": {
+          "tp": 407347,
+          "fp": 104327,
+          "fn": 108522,
+          "tp_pt": 488148,
+          "fp_pt": 55517,
+          "fn_pt": 76444,
+          "idsw": 19904,
+          "g_tot": 564592,
+          "frames": 8000
+        }
+      },
+      "metrics": {
+        "archived": {
+          "jmap": 0.6568036556185464,
+          "precision": 0.7961065053139303,
+          "recall": 0.7896326392940843,
+          "coverage": 0.8646031116275116,
+          "fp": 55517,
+          "fn": 76444,
+          "idsw": 19904,
+          "mota": 0.7310181511604841,
+          "frames": 8000
+        },
+        "rerun": {
+          "jmap": 0.6568036556185464,
+          "precision": 0.7961065053139303,
+          "recall": 0.7896326392940843,
+          "coverage": 0.8646031116275116,
+          "fp": 55517,
+          "fn": 76444,
+          "idsw": 19904,
+          "mota": 0.7310181511604841,
+          "frames": 8000
+        }
+      },
+      "count_differences": {},
+      "all_predictions_equal": true,
+      "segments": [
+        {
+          "segment": "motion_seg01.csv",
+          "archived_sha256": "f2bd6dbfc368cf640df91f5c4a1facc0fc508b37182075002852daa4302f173a",
+          "rerun_sha256": "f2bd6dbfc368cf640df91f5c4a1facc0fc508b37182075002852daa4302f173a",
+          "rows_archived": 68384,
+          "rows_rerun": 68384,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg02.csv",
+          "archived_sha256": "b2e949eea690d849d842457d00c344c8903a3175613d209c1a1170711bda8536",
+          "rerun_sha256": "b2e949eea690d849d842457d00c344c8903a3175613d209c1a1170711bda8536",
+          "rows_archived": 64513,
+          "rows_rerun": 64513,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg03.csv",
+          "archived_sha256": "09e2c41cd45838b0f217c219619122caf97d377b3e5b22c5744564c8043a6725",
+          "rerun_sha256": "09e2c41cd45838b0f217c219619122caf97d377b3e5b22c5744564c8043a6725",
+          "rows_archived": 58985,
+          "rows_rerun": 58985,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg04.csv",
+          "archived_sha256": "3c815325e388061d1bfc2542488e933ec586c5d07a08ba30d9d8947b7fb22d6f",
+          "rerun_sha256": "3c815325e388061d1bfc2542488e933ec586c5d07a08ba30d9d8947b7fb22d6f",
+          "rows_archived": 69409,
+          "rows_rerun": 69409,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg05.csv",
+          "archived_sha256": "56e695953e0c0a73e54db716138ef096809f7069c4ac466b78333caa72af3b74",
+          "rerun_sha256": "56e695953e0c0a73e54db716138ef096809f7069c4ac466b78333caa72af3b74",
+          "rows_archived": 73470,
+          "rows_rerun": 73470,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg06.csv",
+          "archived_sha256": "31972e95dc7e5721c8cb73ccdf2d5681bb53a86684a23c58ed29eedc3c1b98aa",
+          "rerun_sha256": "31972e95dc7e5721c8cb73ccdf2d5681bb53a86684a23c58ed29eedc3c1b98aa",
+          "rows_archived": 60556,
+          "rows_rerun": 60556,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg07.csv",
+          "archived_sha256": "ed409e10a300e29e1b45173123d8f7e6da3d5ae2bb11359dd02c3a77e62f0171",
+          "rerun_sha256": "ed409e10a300e29e1b45173123d8f7e6da3d5ae2bb11359dd02c3a77e62f0171",
+          "rows_archived": 74297,
+          "rows_rerun": 74297,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg08.csv",
+          "archived_sha256": "b5594a4434083582a29c08bbc884f92e5ca4bf3eabee3af58fa910865e6564a8",
+          "rerun_sha256": "b5594a4434083582a29c08bbc884f92e5ca4bf3eabee3af58fa910865e6564a8",
+          "rows_archived": 74051,
+          "rows_rerun": 74051,
+          "coordinates_and_ids_equal": true
+        }
+      ]
+    },
+    "grumt": {
+      "counts": {
+        "archived": {
+          "tp": 337996,
+          "fp": 149553,
+          "fn": 177873,
+          "tp_pt": 539046,
+          "fp_pt": 160365,
+          "fn_pt": 25546,
+          "idsw": 155709,
+          "g_tot": 564592,
+          "frames": 8000
+        },
+        "rerun": {
+          "tp": 337996,
+          "fp": 149553,
+          "fn": 177873,
+          "tp_pt": 539046,
+          "fp_pt": 160365,
+          "fn_pt": 25546,
+          "idsw": 155709,
+          "g_tot": 564592,
+          "frames": 8000
+        }
+      },
+      "metrics": {
+        "archived": {
+          "jmap": 0.5079423283269865,
+          "precision": 0.6932554471447998,
+          "recall": 0.6551973466131905,
+          "coverage": 0.9547531668886559,
+          "fp": 160365,
+          "fn": 25546,
+          "idsw": 155709,
+          "mota": 0.39492589338850004,
+          "frames": 8000
+        },
+        "rerun": {
+          "jmap": 0.5079423283269865,
+          "precision": 0.6932554471447998,
+          "recall": 0.6551973466131905,
+          "coverage": 0.9547531668886559,
+          "fp": 160365,
+          "fn": 25546,
+          "idsw": 155709,
+          "mota": 0.39492589338850004,
+          "frames": 8000
+        }
+      },
+      "count_differences": {},
+      "all_predictions_equal": true,
+      "segments": [
+        {
+          "segment": "motion_seg01.csv",
+          "archived_sha256": "e05e8c21399abb88a8dba04775284acdfd3029ca33381d5d673e910bec43ba1c",
+          "rerun_sha256": "e05e8c21399abb88a8dba04775284acdfd3029ca33381d5d673e910bec43ba1c",
+          "rows_archived": 87846,
+          "rows_rerun": 87846,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg02.csv",
+          "archived_sha256": "208e418b83d4a86b72c9fe89a1b5189f4db0537078ae22ef5f79f9bf831acc8b",
+          "rerun_sha256": "208e418b83d4a86b72c9fe89a1b5189f4db0537078ae22ef5f79f9bf831acc8b",
+          "rows_archived": 82878,
+          "rows_rerun": 82878,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg03.csv",
+          "archived_sha256": "ee5ad348bc7a3f6e005023c4854017579d01b1e8cd86d06e8a1c9b491c0ae35c",
+          "rerun_sha256": "ee5ad348bc7a3f6e005023c4854017579d01b1e8cd86d06e8a1c9b491c0ae35c",
+          "rows_archived": 75924,
+          "rows_rerun": 75924,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg04.csv",
+          "archived_sha256": "9d3a3882e09f0c57d4d6d26a31d5899a35093c287b72072d84159204ac1273a2",
+          "rerun_sha256": "9d3a3882e09f0c57d4d6d26a31d5899a35093c287b72072d84159204ac1273a2",
+          "rows_archived": 89181,
+          "rows_rerun": 89181,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg05.csv",
+          "archived_sha256": "28621ff03e755c00c821d21d9e0ffd3f14d9906356190c130604ab2d2368ccda",
+          "rerun_sha256": "28621ff03e755c00c821d21d9e0ffd3f14d9906356190c130604ab2d2368ccda",
+          "rows_archived": 94702,
+          "rows_rerun": 94702,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg06.csv",
+          "archived_sha256": "16774033f6f5c3c7a9954922f948fbaa3cccf1af1e06795463d8ff2a14d1e09c",
+          "rerun_sha256": "16774033f6f5c3c7a9954922f948fbaa3cccf1af1e06795463d8ff2a14d1e09c",
+          "rows_archived": 77889,
+          "rows_rerun": 77889,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg07.csv",
+          "archived_sha256": "abf6bb474c178f5c77435fd64e04dffa220770184ec1de5157ed9643c51ce709",
+          "rerun_sha256": "abf6bb474c178f5c77435fd64e04dffa220770184ec1de5157ed9643c51ce709",
+          "rows_archived": 95576,
+          "rows_rerun": 95576,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg08.csv",
+          "archived_sha256": "4d8975a937549d63aaa22cfbd9efec2a7150ecf5dfca6507515bb6e2722f8452",
+          "rerun_sha256": "4d8975a937549d63aaa22cfbd9efec2a7150ecf5dfca6507515bb6e2722f8452",
+          "rows_archived": 95415,
+          "rows_rerun": 95415,
+          "coordinates_and_ids_equal": true
+        }
+      ]
+    },
+    "hungarian": {
+      "counts": {
+        "archived": {
+          "tp": 380764,
+          "fp": 231668,
+          "fn": 135105,
+          "tp_pt": 552589,
+          "fp_pt": 181490,
+          "fn_pt": 12003,
+          "idsw": 130773,
+          "g_tot": 564592,
+          "frames": 8000
+        },
+        "rerun": {
+          "tp": 380764,
+          "fp": 231668,
+          "fn": 135105,
+          "tp_pt": 552589,
+          "fp_pt": 181490,
+          "fn_pt": 12003,
+          "idsw": 130773,
+          "g_tot": 564592,
+          "frames": 8000
+        }
+      },
+      "metrics": {
+        "archived": {
+          "jmap": 0.5093580652195142,
+          "precision": 0.6217245343156464,
+          "recall": 0.7381021150718496,
+          "coverage": 0.9787404001473631,
+          "fp": 181490,
+          "fn": 12003,
+          "idsw": 130773,
+          "mota": 0.4256631337319693,
+          "frames": 8000
+        },
+        "rerun": {
+          "jmap": 0.5093580652195142,
+          "precision": 0.6217245343156464,
+          "recall": 0.7381021150718496,
+          "coverage": 0.9787404001473631,
+          "fp": 181490,
+          "fn": 12003,
+          "idsw": 130773,
+          "mota": 0.4256631337319693,
+          "frames": 8000
+        }
+      },
+      "count_differences": {},
+      "all_predictions_equal": true,
+      "segments": [
+        {
+          "segment": "motion_seg01.csv",
+          "archived_sha256": "a5477264fd56abb9cad85f9df45b3de006ab2c77c6e5154ffe243d41c725d903",
+          "rerun_sha256": "a5477264fd56abb9cad85f9df45b3de006ab2c77c6e5154ffe243d41c725d903",
+          "rows_archived": 92461,
+          "rows_rerun": 92461,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg02.csv",
+          "archived_sha256": "a47d470c7d0c44eee59e34d7b031c22bc2554742db8ca9cb7af721ac7468d433",
+          "rerun_sha256": "a47d470c7d0c44eee59e34d7b031c22bc2554742db8ca9cb7af721ac7468d433",
+          "rows_archived": 87168,
+          "rows_rerun": 87168,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg03.csv",
+          "archived_sha256": "a759ca22a1750b0ede1558bd280fc0a4cfec4aec6d83cca0497072b131ecf8fe",
+          "rerun_sha256": "a759ca22a1750b0ede1558bd280fc0a4cfec4aec6d83cca0497072b131ecf8fe",
+          "rows_archived": 79735,
+          "rows_rerun": 79735,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg04.csv",
+          "archived_sha256": "f84943ebf487e3fed4e7b60e106f7399277fed94bcf2b36caacf04d1942cf9f4",
+          "rerun_sha256": "f84943ebf487e3fed4e7b60e106f7399277fed94bcf2b36caacf04d1942cf9f4",
+          "rows_archived": 93362,
+          "rows_rerun": 93362,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg05.csv",
+          "archived_sha256": "5ba00394821e158271ec467a6862d3d04eb610a3962027497bcbf4cd3bf8f110",
+          "rerun_sha256": "5ba00394821e158271ec467a6862d3d04eb610a3962027497bcbf4cd3bf8f110",
+          "rows_archived": 99284,
+          "rows_rerun": 99284,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg06.csv",
+          "archived_sha256": "68a3ecf19d8bb65994a292304a65ae0748fc947bcbd67f5984a7ba5074dfd8f2",
+          "rerun_sha256": "68a3ecf19d8bb65994a292304a65ae0748fc947bcbd67f5984a7ba5074dfd8f2",
+          "rows_archived": 82005,
+          "rows_rerun": 82005,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg07.csv",
+          "archived_sha256": "86e837d277df7b8596599c531847de52e7ea41b3e506766c53ed7a6984a209c3",
+          "rerun_sha256": "86e837d277df7b8596599c531847de52e7ea41b3e506766c53ed7a6984a209c3",
+          "rows_archived": 100065,
+          "rows_rerun": 100065,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg08.csv",
+          "archived_sha256": "a5086112d8bc5e3a04933d336209e9b82758d67bc55f74b82866aa11227c1b10",
+          "rerun_sha256": "a5086112d8bc5e3a04933d336209e9b82758d67bc55f74b82866aa11227c1b10",
+          "rows_archived": 99999,
+          "rows_rerun": 99999,
+          "coordinates_and_ids_equal": true
+        }
+      ]
+    },
+    "nn": {
+      "counts": {
+        "archived": {
+          "tp": 378124,
+          "fp": 230033,
+          "fn": 137745,
+          "tp_pt": 552274,
+          "fp_pt": 180451,
+          "fn_pt": 12318,
+          "idsw": 133133,
+          "g_tot": 564592,
+          "frames": 8000
+        },
+        "rerun": {
+          "tp": 378124,
+          "fp": 230033,
+          "fn": 137745,
+          "tp_pt": 552274,
+          "fp_pt": 180451,
+          "fn_pt": 12318,
+          "idsw": 133133,
+          "g_tot": 564592,
+          "frames": 8000
+        }
+      },
+      "metrics": {
+        "archived": {
+          "jmap": 0.506935227415934,
+          "precision": 0.6217539220957746,
+          "recall": 0.7329845367719324,
+          "coverage": 0.978182475132485,
+          "fp": 180451,
+          "fn": 12318,
+          "idsw": 133133,
+          "mota": 0.4227654660356506,
+          "frames": 8000
+        },
+        "rerun": {
+          "jmap": 0.506935227415934,
+          "precision": 0.6217539220957746,
+          "recall": 0.7329845367719324,
+          "coverage": 0.978182475132485,
+          "fp": 180451,
+          "fn": 12318,
+          "idsw": 133133,
+          "mota": 0.4227654660356506,
+          "frames": 8000
+        }
+      },
+      "count_differences": {},
+      "all_predictions_equal": true,
+      "segments": [
+        {
+          "segment": "motion_seg01.csv",
+          "archived_sha256": "1d6924dbb6103fcbfdfc242983bae2745f5f73bd780eb6bf379765771e57c64e",
+          "rerun_sha256": "1d6924dbb6103fcbfdfc242983bae2745f5f73bd780eb6bf379765771e57c64e",
+          "rows_archived": 92289,
+          "rows_rerun": 92289,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg02.csv",
+          "archived_sha256": "3afcee159bc20ecf658218508e96fb6e1896388dbd2bfe9f38f6fc239abd1229",
+          "rerun_sha256": "3afcee159bc20ecf658218508e96fb6e1896388dbd2bfe9f38f6fc239abd1229",
+          "rows_archived": 87045,
+          "rows_rerun": 87045,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg03.csv",
+          "archived_sha256": "134534149a09159a6d96c6c8546891925ae35178ae455169cdbeb1dd4141031d",
+          "rerun_sha256": "134534149a09159a6d96c6c8546891925ae35178ae455169cdbeb1dd4141031d",
+          "rows_archived": 79580,
+          "rows_rerun": 79580,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg04.csv",
+          "archived_sha256": "2ca954551fe3d983d07e9eae675bfe202d9d2ed6e631c217eb6d91b2c3f6628f",
+          "rerun_sha256": "2ca954551fe3d983d07e9eae675bfe202d9d2ed6e631c217eb6d91b2c3f6628f",
+          "rows_archived": 93181,
+          "rows_rerun": 93181,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg05.csv",
+          "archived_sha256": "4a0e32dedcf599b0484193acdcb18d03f3afd195f6df1fc8a1e3bf6b7a0b3df1",
+          "rerun_sha256": "4a0e32dedcf599b0484193acdcb18d03f3afd195f6df1fc8a1e3bf6b7a0b3df1",
+          "rows_archived": 99116,
+          "rows_rerun": 99116,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg06.csv",
+          "archived_sha256": "f196a49ca5712c1ce5f75ef774c2f6f4df8a1b9b272979ab2c45066397fb0abe",
+          "rerun_sha256": "f196a49ca5712c1ce5f75ef774c2f6f4df8a1b9b272979ab2c45066397fb0abe",
+          "rows_archived": 81868,
+          "rows_rerun": 81868,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg07.csv",
+          "archived_sha256": "6439a0fdcf1b310ccb007712185029c66a155aa422893e005cd105914c7fe7fe",
+          "rerun_sha256": "6439a0fdcf1b310ccb007712185029c66a155aa422893e005cd105914c7fe7fe",
+          "rows_archived": 99861,
+          "rows_rerun": 99861,
+          "coordinates_and_ids_equal": true
+        },
+        {
+          "segment": "motion_seg08.csv",
+          "archived_sha256": "710d2108d979d96654b7cda42650d93bcc660aa8530849c8b817a3c027c14531",
+          "rerun_sha256": "710d2108d979d96654b7cda42650d93bcc660aa8530849c8b817a3c027c14531",
+          "rows_archived": 99785,
+          "rows_rerun": 99785,
+          "coordinates_and_ids_equal": true
+        }
+      ]
+    }
+  },
+  "pala_ppo_segment01": {
+    "scope": "seed3, segment01, 1000 frames",
+    "data_sha256": "a3436ff29972949d5b1c4e35e7abed4f3d773118d06f8e7ade38cd7ff7bae7b0",
+    "data_matches_record": true,
+    "expected": {
+      "FN": 3313,
+      "FP": 4244,
+      "MOTA": 0.5401666666666667,
+      "MOTP": 0.0001156608514158734,
+      "TP": 14687,
+      "f1": 0.7953751590804473,
+      "gt_pairs": 17352,
+      "id_switches": 720,
+      "jmap": 0.6682585790950716,
+      "pair_FN": 3779,
+      "pair_FP": 2959,
+      "pair_TP": 13573,
+      "pair_f1": 0.801145083225121,
+      "pair_jaccard": 0.6682585790950716,
+      "pair_precision": 0.8210137914347931,
+      "pair_recall": 0.7822153065929,
+      "precision": 0.7758174422904232,
+      "pred_pairs": 16532,
+      "recall": 0.8159444444444445,
+      "signed_jmap": 0.3365171581901433
+    },
+    "actual": {
+      "FN": 3313,
+      "FP": 4244,
+      "MOTA": 0.5401666666666667,
+      "MOTP": 0.0001156608514158734,
+      "TP": 14687,
+      "f1": 0.7953751590804473,
+      "gt_pairs": 17352,
+      "id_switches": 720,
+      "jmap": 0.6682585790950716,
+      "pair_FN": 3779,
+      "pair_FP": 2959,
+      "pair_TP": 13573,
+      "pair_f1": 0.801145083225121,
+      "pair_jaccard": 0.6682585790950716,
+      "pair_precision": 0.8210137914347931,
+      "pair_recall": 0.7822153065929,
+      "precision": 0.7758174422904232,
+      "pred_pairs": 16532,
+      "recall": 0.8159444444444445,
+      "signed_jmap": 0.3365171581901433
+    },
+    "differences": {}
+  },
+  "pala_grumt_segment01": {
+    "scope": "seed2, segment01, 1000 frames, association_raw",
+    "expected": {
+      "MOTA": 0.26461111111111113,
+      "MOTP": 2.8024163397842562e-14,
+      "precision": 0.6205236110549104,
+      "recall": 0.8519444444444444,
+      "f1": 0.7180483693489101,
+      "TP": 15335,
+      "FP": 9378,
+      "FN": 2665,
+      "id_switches": 1194,
+      "pair_precision": 0.8047440990885721,
+      "pair_recall": 0.7937989857076994,
+      "pair_f1": 0.7992340721828942,
+      "pair_jaccard": 0.6656035565864502,
+      "jmap": 0.6656035565864502,
+      "signed_jmap": 0.33120711317290036,
+      "pair_TP": 13774,
+      "pair_FP": 3342,
+      "pair_FN": 3578,
+      "pred_pairs": 17116,
+      "gt_pairs": 17352
+    },
+    "actual": {
+      "MOTA": 0.2646666666666667,
+      "MOTP": 2.8024163397842562e-14,
+      "precision": 0.620548721269019,
+      "recall": 0.8519444444444444,
+      "f1": 0.7180651807454579,
+      "TP": 15335,
+      "FP": 9377,
+      "FN": 2665,
+      "id_switches": 1194,
+      "pair_precision": 0.8047555062218846,
+      "pair_recall": 0.7938566159520516,
+      "pair_f1": 0.7992689082944093,
+      "pair_jaccard": 0.6656518797719145,
+      "jmap": 0.6656518797719145,
+      "signed_jmap": 0.3313037595438291,
+      "pair_TP": 13775,
+      "pair_FP": 3342,
+      "pair_FN": 3577,
+      "pred_pairs": 17117,
+      "gt_pairs": 17352
+    },
+    "differences": {
+      "MOTA": [
+        0.26461111111111113,
+        0.2646666666666667
+      ],
+      "precision": [
+        0.6205236110549104,
+        0.620548721269019
+      ],
+      "f1": [
+        0.7180483693489101,
+        0.7180651807454579
+      ],
+      "FP": [
+        9378,
+        9377
+      ],
+      "pair_precision": [
+        0.8047440990885721,
+        0.8047555062218846
+      ],
+      "pair_recall": [
+        0.7937989857076994,
+        0.7938566159520516
+      ],
+      "pair_f1": [
+        0.7992340721828942,
+        0.7992689082944093
+      ],
+      "pair_jaccard": [
+        0.6656035565864502,
+        0.6656518797719145
+      ],
+      "jmap": [
+        0.6656035565864502,
+        0.6656518797719145
+      ],
+      "signed_jmap": [
+        0.33120711317290036,
+        0.3313037595438291
+      ],
+      "pair_TP": [
+        13774,
+        13775
+      ],
+      "pair_FN": [
+        3578,
+        3577
+      ],
+      "pred_pairs": [
+        17116,
+        17117
+      ]
+    }
+  },
+  "pala_grumt_cuda": {
+    "scope": "seed2, segment01, 1000 frames, association_raw",
+    "device": "cuda",
+    "expected": {
+      "MOTA": 0.26461111111111113,
+      "MOTP": 2.8024163397842562e-14,
+      "precision": 0.6205236110549104,
+      "recall": 0.8519444444444444,
+      "f1": 0.7180483693489101,
+      "TP": 15335,
+      "FP": 9378,
+      "FN": 2665,
+      "id_switches": 1194,
+      "pair_precision": 0.8047440990885721,
+      "pair_recall": 0.7937989857076994,
+      "pair_f1": 0.7992340721828942,
+      "pair_jaccard": 0.6656035565864502,
+      "jmap": 0.6656035565864502,
+      "signed_jmap": 0.33120711317290036,
+      "pair_TP": 13774,
+      "pair_FP": 3342,
+      "pair_FN": 3578,
+      "pred_pairs": 17116,
+      "gt_pairs": 17352
+    },
+    "actual": {
+      "MOTA": 0.2646666666666667,
+      "MOTP": 2.8024163397842562e-14,
+      "precision": 0.620548721269019,
+      "recall": 0.8519444444444444,
+      "f1": 0.7180651807454579,
+      "TP": 15335,
+      "FP": 9377,
+      "FN": 2665,
+      "id_switches": 1194,
+      "pair_precision": 0.8047555062218846,
+      "pair_recall": 0.7938566159520516,
+      "pair_f1": 0.7992689082944093,
+      "pair_jaccard": 0.6656518797719145,
+      "jmap": 0.6656518797719145,
+      "signed_jmap": 0.3313037595438291,
+      "pair_TP": 13775,
+      "pair_FP": 3342,
+      "pair_FN": 3577,
+      "pred_pairs": 17117,
+      "gt_pairs": 17352
+    },
+    "differences": {
+      "MOTA": [
+        0.26461111111111113,
+        0.2646666666666667
+      ],
+      "precision": [
+        0.6205236110549104,
+        0.620548721269019
+      ],
+      "f1": [
+        0.7180483693489101,
+        0.7180651807454579
+      ],
+      "FP": [
+        9378,
+        9377
+      ],
+      "pair_precision": [
+        0.8047440990885721,
+        0.8047555062218846
+      ],
+      "pair_recall": [
+        0.7937989857076994,
+        0.7938566159520516
+      ],
+      "pair_f1": [
+        0.7992340721828942,
+        0.7992689082944093
+      ],
+      "pair_jaccard": [
+        0.6656035565864502,
+        0.6656518797719145
+      ],
+      "jmap": [
+        0.6656035565864502,
+        0.6656518797719145
+      ],
+      "signed_jmap": [
+        0.33120711317290036,
+        0.3313037595438291
+      ],
+      "pair_TP": [
+        13774,
+        13775
+      ],
+      "pair_FN": [
+        3578,
+        3577
+      ],
+      "pred_pairs": [
+        17116,
+        17117
+      ]
+    }
+  },
+  "original_grumt_equals_release_on_l20": true,
+  "grumt_first_historical_prediction_difference_frame": 130,
+  "historical_grumt_difference_cause": "Unresolved; not reproduced as a release-wrapper change.",
+  "older_local_vessel_two_count_difference_cause": "Unresolved; L20 reproduces 19904 IDSW.",
+  "tests": {
+    "vessel": {
+      "tests": 54,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "paper": {
+      "tests": 38,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "grumt": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "public": {
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  }
+}

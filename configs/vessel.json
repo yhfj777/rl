@@ -1,0 +1,25 @@
+{
+  "segments": 8,
+  "frames_per_segment": 1000,
+  "ppo_seed": 3,
+  "grumt_seed": 2,
+  "normalization_target_displacement": 3.27,
+  "reference_label": 1,
+  "geometric_gate": 15,
+  "geometric_max_gap": 1,
+  "geometric_min_points": 2,
+  "grumt": {
+    "gate": 10,
+    "max_disp": 3,
+    "min_points": 2,
+    "origin_x": -1283.8,
+    "origin_z": -618.5,
+    "scale": 2556.9
+  },
+  "levels": {
+    "clean": {"match_radius": 1.1, "confirmed_miss_limit": 1, "spawn_factor": 1.03},
+    "mild": {"match_radius": 1.1, "confirmed_miss_limit": 0, "spawn_factor": 1.04},
+    "medium": {"match_radius": 2.1, "confirmed_miss_limit": 0, "spawn_factor": 1.04},
+    "hard": {"match_radius": 3.0, "confirmed_miss_limit": 0, "spawn_factor": 1.04}
+  }
+}
